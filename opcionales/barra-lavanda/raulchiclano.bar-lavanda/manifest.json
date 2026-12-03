@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "raulchiclano.bar-lavanda",
+  "name": "Barra Lavanda",
+  "version": "1.0.0",
+  "author": "Raúl",
+  "description": "Barra de Omarchy con la paleta del tema en Qt 6.12.",
+  "kinds": ["bar"],
+  "entryPoints": {"bar": "Lavanda.qml"}
+}

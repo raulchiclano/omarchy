@@ -21,4 +21,4 @@ end
 
 ## Iconos lavanda de la barra
 
-La VM tiene activa una corrección local para que la barra use la paleta de Omarchy con Qt 6.12. Los archivos de esa corrección siguen únicamente en la VM.
+La VM tiene activa una corrección local para que la barra use la paleta de Omarchy con Qt 6.12. El repositorio conserva los dos archivos probados y la [guía de activación manual](../../opcionales/barra-lavanda/README.md). En el portátil se aplicará solo si aparece el mismo problema.
